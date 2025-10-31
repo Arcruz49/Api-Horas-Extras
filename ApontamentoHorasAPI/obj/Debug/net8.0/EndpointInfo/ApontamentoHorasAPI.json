@@ -1,0 +1,61 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ApontamentoHorasAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Principal/GetAllApontamentos": {
+      "get": {
+        "tags": [
+          "Principal"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Principal/CreateApontamento": {
+      "post": {
+        "tags": [
+          "Principal"
+        ],
+        "parameters": [
+          {
+            "name": "numeroTarefa",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "default": ""
+            }
+          },
+          {
+            "name": "qtdHoras",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "format": "double",
+              "default": 0
+            }
+          },
+          {
+            "name": "data",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

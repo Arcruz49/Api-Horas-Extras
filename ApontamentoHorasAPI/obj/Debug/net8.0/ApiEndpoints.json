@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "ApontamentoHorasAPI.Controllers.PrincipalController",
+    "Method": "CreateApontamento",
+    "RelativePath": "api/Principal/CreateApontamento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroTarefa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "qtdHoras",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "data",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApontamentoHorasAPI.Controllers.PrincipalController",
+    "Method": "GetAllApontamentos",
+    "RelativePath": "api/Principal/GetAllApontamentos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

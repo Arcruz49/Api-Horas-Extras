@@ -1,0 +1,6 @@
+@ApontamentoHorasAPI_HostAddress = http://localhost:5252
+
+GET {{ApontamentoHorasAPI_HostAddress}}/teste/
+Accept: application/json
+
+###
